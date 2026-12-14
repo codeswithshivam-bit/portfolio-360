@@ -176,3 +176,281 @@ html.light-theme .light-hero-canvas {
   mix-blend-mode: multiply;
   filter: contrast(1.08) brightness(0.96) saturate(1.1);
 }
+
+/* Color accents for sections below the 360 hero (dark mode) */
+:root:not(.light-theme) section ~ section,
+:root:not(.light-theme) footer {
+  position: relative;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(56, 189, 248, 0.08), transparent 38%),
+    radial-gradient(circle at 88% 24%, rgba(251, 191, 36, 0.07), transparent 36%),
+    radial-gradient(circle at 50% 90%, rgba(168, 85, 247, 0.07), transparent 42%);
+}
+
+:root:not(.light-theme) section ~ section h2,
+:root:not(.light-theme) section ~ section h3 {
+  background: linear-gradient(90deg, #ffffff 0%, #bae6fd 55%, #fde68a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+:root:not(.light-theme) section ~ section [class*="border-white"],
+:root:not(.light-theme) footer [class*="border-white"] {
+  border-color: rgba(125, 211, 252, 0.22);
+}
+
+:root:not(.light-theme) section ~ section [class*="border-white"]:hover,
+:root:not(.light-theme) footer [class*="border-white"]:hover {
+  border-color: rgba(251, 191, 36, 0.48);
+}
+
+/* Scroll & hover animations for sections below the 360 hero */
+@keyframes subtleDrift {
+  0%, 100% {
+    background-position: 0% 0%, 100% 0%, 50% 100%;
+  }
+  50% {
+    background-position: 8% 12%, 92% 14%, 46% 88%;
+  }
+}
+
+section ~ section,
+footer {
+  animation: subtleDrift 18s ease-in-out infinite;
+}
+
+section ~ section [class*="rounded-"],
+footer [class*="rounded-"] {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease,
+              box-shadow 0.35s ease,
+              background-color 0.35s ease;
+}
+
+section ~ section [class*="rounded-"]:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px -12px rgba(56, 189, 248, 0.22);
+}
+
+section ~ section a,
+section ~ section button,
+footer a,
+footer button {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              color 0.25s ease,
+              border-color 0.25s ease,
+              background-color 0.25s ease;
+}
+
+section ~ section a:active,
+section ~ section button:active {
+  transform: scale(0.97);
+}
+
+/* Extra detail & motion for sections below the 360 hero */
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+.below-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  z-index: 60;
+  pointer-events: none;
+  background: linear-gradient(90deg, #38bdf8, #a855f7, #fbbf24);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+}
+
+section ~ section article,
+section ~ section [class*="rounded-2xl"],
+section ~ section [class*="rounded-xl"],
+footer [class*="rounded-2xl"],
+footer [class*="rounded-xl"] {
+  position: relative;
+  overflow: hidden;
+}
+
+section ~ section article::before,
+section ~ section [class*="rounded-2xl"]::before,
+section ~ section [class*="rounded-xl"]::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.06),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+section ~ section article:hover::before,
+section ~ section [class*="rounded-2xl"]:hover::before,
+section ~ section [class*="rounded-xl"]:hover::before {
+  animation: sheenSweep 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+section ~ section [class*="rounded-full"].w-1\.5,
+section ~ section [class*="rounded-full"].w-2,
+section ~ section span[class*="animate-pulse"] {
+  animation: softPulse 2.6s ease-in-out infinite;
+}
+
+/* Extra detail & motion for sections below the 360 hero */
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+
+@keyframes softPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+.below-scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  z-index: 60;
+  pointer-events: none;
+  background: linear-gradient(90deg, #38bdf8, #a855f7, #fbbf24);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+}
+
+section ~ section article,
+section ~ section [class*="rounded-2xl"],
+section ~ section [class*="rounded-xl"],
+footer [class*="rounded-2xl"],
+footer [class*="rounded-xl"] {
+  position: relative;
+  overflow: hidden;
+}
+
+section ~ section article::before,
+section ~ section [class*="rounded-2xl"]::before,
+section ~ section [class*="rounded-xl"]::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.06),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+section ~ section article:hover::before,
+section ~ section [class*="rounded-2xl"]:hover::before,
+section ~ section [class*="rounded-xl"]:hover::before {
+  animation: sheenSweep 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+section ~ section [class*="rounded-full"].w-1\.5,
+section ~ section [class*="rounded-full"].w-2,
+section ~ section span[class*="animate-pulse"] {
+  animation: softPulse 2.6s ease-in-out infinite;
+}
+
+/* Cursor spotlight & floating section indicator below the 360 hero */
+section ~ section article::after,
+section ~ section [class*="rounded-2xl"]::after,
+section ~ section [class*="rounded-xl"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    280px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(56, 189, 248, 0.14),
+    rgba(251, 191, 36, 0.06) 45%,
+    transparent 75%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+section ~ section article:hover::after,
+section ~ section [class*="rounded-2xl"]:hover::after,
+section ~ section [class*="rounded-xl"]:hover::after {
+  opacity: 1;
+}
+
+.below-section-pill {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 55;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  backdrop-filter: blur(12px);
+  background: rgba(12, 14, 20, 0.78);
+  border: 1px solid rgba(125, 211, 252, 0.28);
+  color: #f5f5f7;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.below-section-pill.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+html.light-theme .below-section-pill {
+  background: rgba(252, 251, 247, 0.88);
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #09090b;
+}
