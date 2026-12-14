@@ -24,7 +24,7 @@ export const Navbar: React.FC = () => {
     <>
       <header className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${scrolled ? 'bg-[#070708]/75 backdrop-blur-md border-b border-white/10 py-4' : 'bg-transparent py-6'}`}>
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 md:px-12">
-          <a href="#" className="font-display text-lg font-bold tracking-[0.2em] uppercase text-white">SRI</a>
+          <a href="#" className="font-display text-lg font-bold tracking-[0.2em] uppercase text-white">SHIVAM</a>
           <nav className="hidden md:flex items-center gap-8">
             {NAV_LINKS.map((item) => (
               <a key={item.label} href={item.href} className="text-xs uppercase tracking-[0.18em] text-white/65 hover:text-white transition-colors">{item.label}</a>
@@ -45,7 +45,7 @@ export const Navbar: React.FC = () => {
         {mobileOpen && (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }} className="fixed inset-0 z-50 flex flex-col justify-between bg-[#070708] p-8 md:hidden">
             <div className="flex items-center justify-between">
-              <span className="font-display text-lg font-bold tracking-[0.2em]">SRI</span>
+              <span className="font-display text-lg font-bold tracking-[0.2em]">SHIVAM</span>
               <button onClick={() => setMobileOpen(false)} aria-label="Close Navigation Menu" className="p-2 text-white/80"><X className="h-6 w-6" /></button>
             </div>
             <nav className="flex flex-col gap-6">

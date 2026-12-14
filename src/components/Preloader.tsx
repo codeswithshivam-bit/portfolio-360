@@ -13,7 +13,7 @@ export const Preloader: React.FC<Props> = ({ progress, isLoaded }) => (
       >
         <div className="w-full max-w-xs space-y-4">
           <div className="flex items-center justify-between text-xs tracking-[0.25em] uppercase text-white/70 font-mono-code">
-            <span className="text-white font-semibold">SRI</span>
+            <span className="text-white font-semibold">SHIVAM</span>
             <span>{Math.round(progress)}%</span>
           </div>
           <div className="h-[1px] w-full bg-white/15 overflow-hidden">

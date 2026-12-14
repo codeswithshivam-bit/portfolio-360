@@ -1,14 +1,14 @@
-import React, { useState } from 'react';
-import { ArrowUpRight, CheckCircle2, Mail } from 'lucide-react';
-import { ACHIEVEMENTS } from '../data/portfolioData';
+import React, { useState } from "react";
+import { ArrowUpRight, CheckCircle2, Mail, Phone, MapPin } from "lucide-react";
+import { ACHIEVEMENTS } from "../data/portfolioData";
 
 export const ProofAndContact: React.FC = () => {
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
-    name: '',
-    email: '',
-    projectType: 'Premium Portfolio Website',
-    message: '',
+    name: "",
+    email: "",
+    projectType: "AI / Momo AI Collaboration",
+    message: "",
   });
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -18,16 +18,14 @@ export const ProofAndContact: React.FC = () => {
 
   return (
     <>
-      {/* Section 18: Achievements & Section 19: Social / Community */}
       <section className="relative z-10 border-t border-white/10 bg-[#070708] py-28 md:py-36 px-6 md:px-12">
         <div className="mx-auto max-w-7xl space-y-28">
-          {/* Achievements */}
           <div>
             <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-white/45">
-              05 / Milestones & Recognition
+              05 / Journey &amp; Highlights
             </p>
             <h2 className="mt-4 font-display text-4xl sm:text-5xl font-bold tracking-tight text-white mb-12">
-              Selected achievements.
+              Education, builds &amp; pursuits.
             </h2>
 
             <div className="divide-y divide-white/10 border-y border-white/10">
@@ -47,51 +45,63 @@ export const ProofAndContact: React.FC = () => {
             </div>
           </div>
 
-          {/* Section 19: Social / Community */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center border border-white/10 bg-[#0b0b0e] p-8 sm:p-12 rounded-2xl">
             <div className="lg:col-span-7 space-y-4">
               <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-white/45">
-                Community & Creator — Sri Tech
+                Collaborative Collective — Team M2
               </p>
               <h3 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
-                Building beyond code.
+                Building with Team M2 &amp; beyond.
               </h3>
               <p className="text-base leading-relaxed text-white/65">
-                Through <span className="text-white font-medium">Sri Tech</span> and a growing 40K+ developer community, I share practical insights on full-stack engineering, AI workflows, GitHub best practices, resumes, and navigating tech careers.
+                Alongside <span className="text-white font-medium">Team M2</span>, I&apos;ve collaborated on multiple software builds—combining strong <span className="text-white font-medium">Java</span> engineering, AI experimentation with <span className="text-white font-medium">Momo AI</span>, and analytical discipline from <span className="text-white font-medium">stock market</span> investing, <span className="text-white font-medium">chess</span>, and <span className="text-white font-medium">basketball</span>.
               </p>
             </div>
             <div className="lg:col-span-5 flex flex-wrap lg:justify-end gap-3">
-              {['GitHub', 'LinkedIn', 'Instagram'].map((platform) => (
-                <a
-                  key={platform}
-                  href="#contact"
-                  className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 font-mono-code text-xs uppercase tracking-[0.18em] text-white hover:bg-white hover:text-black transition"
-                >
-                  {platform}
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
-              ))}
+              <a
+                href="https://github.com/codeswithshivam-bit"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 font-mono-code text-xs uppercase tracking-[0.18em] text-white hover:bg-white hover:text-black transition"
+              >
+                GitHub
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href="https://instagram.com/codeswithshivam"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 font-mono-code text-xs uppercase tracking-[0.18em] text-white hover:bg-white hover:text-black transition"
+              >
+                Instagram
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href="mailto:codeswithshivam@gmail.com"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 font-mono-code text-xs uppercase tracking-[0.18em] text-white hover:bg-white hover:text-black transition"
+              >
+                Email
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
             </div>
           </div>
 
-          {/* Section 20: Client Endorsements (Real-only placeholder ready for verified quotes) */}
           <div className="border-t border-white/10 pt-16 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
               <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-white/45">
-                Client Endorsements
+                Roots &amp; Ambition
               </p>
               <p className="mt-2 font-display text-2xl font-semibold text-white/85">
-                Trusted across 20+ shipped client engagements.
+                From Jaunpur &amp; Azamgarh to VIT Vellore.
               </p>
             </div>
             <p className="text-sm text-white/50 max-w-md">
-              Verified client testimonials and case references available upon request or added directly as new launches go live.
+              Open to internships, Team M2 collaborations, Java &amp; AI software projects, and high-impact web builds.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Section 21: Contact */}
       <section id="contact" className="relative z-10 border-t border-white/10 bg-[#09090b] py-28 md:py-36 px-6 md:px-12">
         <div className="mx-auto max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-14">
           <div className="lg:col-span-5 space-y-6">
@@ -102,28 +112,42 @@ export const ProofAndContact: React.FC = () => {
               Have an idea? Let&apos;s build it.
             </h2>
             <p className="text-base leading-relaxed text-white/65">
-              Whether you&apos;re looking for a premium portfolio, business website or custom digital product, let&apos;s create something people remember.
+              Want to collaborate on an AI tool, Java application, Team M2 project, or discuss tech, markets, or chess? Reach out directly.
             </p>
 
             <div className="flex flex-wrap gap-3 pt-2">
               <a
-                href="#contact-form"
-                className="rounded-full bg-white px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-black hover:bg-white/90 transition"
-              >
-                Start a Project
-              </a>
-              <a
-                href="mailto:hello@sritech.dev"
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] text-white hover:border-white/50 transition"
+                href="mailto:codeswithshivam@gmail.com"
+                className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-black hover:bg-white/90 transition"
               >
                 <Mail className="h-3.5 w-3.5" />
-                Let&apos;s Connect
+                Email Shivam
+              </a>
+              <a
+                href="tel:+917905055441"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] text-white hover:border-white/50 transition"
+              >
+                <Phone className="h-3.5 w-3.5" />
+                +91 7905055441
               </a>
             </div>
 
-            <div className="pt-8 border-t border-white/10 space-y-2 font-mono-code text-xs text-white/55">
-              <p>EMAIL — hello@sritech.dev</p>
-              <p>SOCIAL — LinkedIn · GitHub · Instagram</p>
+            <div className="pt-8 border-t border-white/10 space-y-2.5 font-mono-code text-xs text-white/65">
+              <p className="flex items-center gap-2">
+                <Mail className="h-3.5 w-3.5 text-white/45" />
+                <span>EMAIL — codeswithshivam@gmail.com</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <Phone className="h-3.5 w-3.5 text-white/45" />
+                <span>PHONE — +91 7905055441</span>
+              </p>
+              <p className="flex items-center gap-2">
+                <MapPin className="h-3.5 w-3.5 text-white/45" />
+                <span>HOMETOWN — Jaunpur, Uttar Pradesh, India</span>
+              </p>
+              <p className="pt-1 text-white/50">
+                INSTAGRAM — <a href="https://instagram.com/codeswithshivam" target="_blank" rel="noreferrer" className="text-white underline hover:text-white/80">@codeswithshivam</a> · GITHUB — <a href="https://github.com/codeswithshivam-bit" target="_blank" rel="noreferrer" className="text-white underline hover:text-white/80">codeswithshivam-bit</a>
+              </p>
             </div>
           </div>
 
@@ -132,10 +156,10 @@ export const ProofAndContact: React.FC = () => {
               <div className="rounded-2xl border border-white/15 bg-[#070708] p-10 space-y-4">
                 <CheckCircle2 className="h-8 w-8 text-white" />
                 <h3 className="font-display text-2xl font-bold text-white">
-                  Brief received.
+                  Message noted, {form.name || "friend"}.
                 </h3>
                 <p className="text-sm text-white/65 leading-relaxed">
-                  Thank you, {form.name || 'friend'}. Your inquiry for <span className="text-white">{form.projectType}</span> is ready—connect your preferred form endpoint (Formspree, Resend, or custom API) to receive instant inbox alerts.
+                  For the fastest reply on your <span className="text-white">{form.projectType}</span> inquiry, you can also email <a href="mailto:codeswithshivam@gmail.com" className="text-white underline">codeswithshivam@gmail.com</a> or call/WhatsApp <a href="tel:+917905055441" className="text-white underline">+91 7905055441</a>.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -180,19 +204,19 @@ export const ProofAndContact: React.FC = () => {
 
                 <div className="space-y-2">
                   <label className="block font-mono-code text-[11px] uppercase tracking-[0.2em] text-white/50">
-                    Project Type
+                    Topic / Project Type
                   </label>
                   <select
                     value={form.projectType}
                     onChange={(e) => setForm({ ...form, projectType: e.target.value })}
                     className="w-full border-b border-white/20 bg-[#070708] py-3 text-sm text-white focus:border-white focus:outline-none"
                   >
-                    <option>Premium Portfolio Website</option>
-                    <option>Business Website</option>
-                    <option>Interactive Website</option>
-                    <option>Landing Page</option>
-                    <option>AI-Powered Web Application</option>
-                    <option>Custom Full-Stack Development</option>
+                    <option>AI / Momo AI Collaboration</option>
+                    <option>Java / Software Development</option>
+                    <option>Team M2 Project Inquiry</option>
+                    <option>Interactive Portfolio Website</option>
+                    <option>Internship / Tech Opportunity</option>
+                    <option>Stock Market / Chess / General Connect</option>
                   </select>
                 </div>
 
@@ -205,7 +229,7 @@ export const ProofAndContact: React.FC = () => {
                     required
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
-                    placeholder="Tell me about your goals, timeline, and vision..."
+                    placeholder="Tell me about your project, idea, or collaboration..."
                     className="w-full border-b border-white/20 bg-transparent py-3 text-sm text-white placeholder:text-white/30 focus:border-white focus:outline-none resize-none"
                   />
                 </div>
@@ -214,7 +238,7 @@ export const ProofAndContact: React.FC = () => {
                   type="submit"
                   className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-black hover:bg-white/90 transition"
                 >
-                  Let&apos;s Build
+                  Send Message
                   <ArrowUpRight className="h-4 w-4" />
                 </button>
               </form>
@@ -223,34 +247,32 @@ export const ProofAndContact: React.FC = () => {
         </div>
       </section>
 
-      {/* Section 22: Dramatic Minimal Final CTA */}
       <section className="relative z-10 border-t border-white/10 bg-[#070708] py-28 md:py-40 px-6 md:px-12 text-center">
         <div className="mx-auto max-w-4xl space-y-8">
           <h2 className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.04] text-white">
-            Your next website could look like this. Let&apos;s make it happen.
+            Great code, sharp strategy, bold ideas. Let&apos;s build together.
           </h2>
           <div>
             <a
               href="#contact-form"
               className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-black hover:scale-[1.02] transition-transform"
             >
-              Start a Project →
+              Get in Touch →
             </a>
           </div>
         </div>
       </section>
 
-      {/* Section 23: Minimal Footer */}
       <footer className="relative z-10 border-t border-white/10 bg-[#070708] py-8 px-6 md:px-12">
         <div className="mx-auto max-w-7xl flex flex-col sm:flex-row items-center justify-between gap-4 font-mono-code text-xs text-white/50">
           <div className="font-display text-sm font-bold tracking-[0.2em] uppercase text-white">
-            Sri
+            Shivam Singh Chauhan
           </div>
-          <div>Built with curiosity + code.</div>
+          <div>Jaunpur, UP · VIT &apos;30 · Team M2</div>
           <div className="flex items-center gap-6">
-            <a href="#contact" className="hover:text-white transition">LinkedIn</a>
-            <a href="#contact" className="hover:text-white transition">GitHub</a>
-            <a href="#contact" className="hover:text-white transition">Instagram</a>
+            <a href="https://github.com/codeswithshivam-bit" target="_blank" rel="noreferrer" className="hover:text-white transition">GitHub</a>
+            <a href="https://instagram.com/codeswithshivam" target="_blank" rel="noreferrer" className="hover:text-white transition">Instagram</a>
+            <a href="mailto:codeswithshivam@gmail.com" className="hover:text-white transition">Email</a>
             <span>2026</span>
           </div>
         </div>
