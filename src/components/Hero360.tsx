@@ -86,27 +86,34 @@ export const Hero360: React.FC<Hero360Props> = ({
 
       const edgeSolid = isLight ? "#fcfbf7" : "#070708";
       const edgeZero = isLight ? "rgba(252, 251, 247, 0)" : "rgba(7, 7, 8, 0)";
-      const bottomStrong = isLight ? "rgba(252, 251, 247, 0.85)" : "rgba(7, 7, 8, 0.88)";
+      const bottomStrong = isLight ? "rgba(252, 251, 247, 0.94)" : "rgba(7, 7, 8, 0.92)";
 
-      // Subtle outer edge feather (8%) so it doesn't wash out the portrait like clouds
-      const leftFade = ctx.createLinearGradient(drawX, 0, drawX + drawWidth * 0.08, 0);
+      // Smooth top edge blend in both modes
+      const topFade = ctx.createLinearGradient(0, drawY - 1, 0, drawY + targetHeight * 0.11);
+      topFade.addColorStop(0, edgeSolid);
+      topFade.addColorStop(1, edgeZero);
+      ctx.fillStyle = topFade;
+      ctx.fillRect(drawX - 2, drawY - 2, drawWidth + 4, targetHeight * 0.12);
+
+      // Left & right edge feather for seamless background integration
+      const leftFade = ctx.createLinearGradient(drawX, 0, drawX + drawWidth * 0.14, 0);
       leftFade.addColorStop(0, edgeSolid);
       leftFade.addColorStop(1, edgeZero);
       ctx.fillStyle = leftFade;
-      ctx.fillRect(drawX - 1, drawY, drawWidth * 0.09, targetHeight);
+      ctx.fillRect(drawX - 2, drawY - 1, drawWidth * 0.15, targetHeight + 2);
 
-      const rightFade = ctx.createLinearGradient(drawX + drawWidth * 0.92, 0, drawX + drawWidth, 0);
+      const rightFade = ctx.createLinearGradient(drawX + drawWidth * 0.86, 0, drawX + drawWidth, 0);
       rightFade.addColorStop(0, edgeZero);
       rightFade.addColorStop(1, edgeSolid);
       ctx.fillStyle = rightFade;
-      ctx.fillRect(drawX + drawWidth * 0.91, drawY, drawWidth * 0.1, targetHeight);
+      ctx.fillRect(drawX + drawWidth * 0.85, drawY - 1, drawWidth * 0.16, targetHeight + 2);
 
-      // Soft bottom vignette near scroll cue
-      const bottomFade = ctx.createLinearGradient(0, height * 0.88, 0, height);
+      // Smooth bottom blend into the section base
+      const bottomFade = ctx.createLinearGradient(0, height * 0.84, 0, height);
       bottomFade.addColorStop(0, edgeZero);
       bottomFade.addColorStop(1, bottomStrong);
       ctx.fillStyle = bottomFade;
-      ctx.fillRect(0, height * 0.88, width, height * 0.12);
+      ctx.fillRect(0, height * 0.84, width, height * 0.16);
     }
     ctx.restore();
   };
@@ -205,15 +212,21 @@ export const Hero360: React.FC<Hero360Props> = ({
               Building digital experiences that people remember.
             </h1>
           </div>
-          <div className="hidden md:flex md:col-span-4 md:col-start-9 flex-col items-end text-right space-y-5 pt-2">
+          <div className="hidden md:flex md:col-span-4 md:col-start-9 flex-col items-end text-right space-y-4 pt-6">
             <p className="text-sm leading-relaxed text-white/65 max-w-xs">
               Full-stack developer focused on premium websites, interactive experiences and modern digital products.
             </p>
-            <div className="flex flex-wrap items-center justify-end gap-3">
-              <a href="#work" className="rounded-full bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-black hover:bg-white/90 transition">
+            <div className="flex flex-col items-end gap-2.5">
+              <a
+                href="#work"
+                className="rounded-full bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-black hover:bg-white/90 transition"
+              >
                 View My Work
               </a>
-              <a href="#contact" className="inline-flex items-center gap-1.5 rounded-full border border-white/20 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.15em] text-white hover:border-white/50 transition">
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/20 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.15em] text-white hover:border-white/50 transition"
+              >
                 Let&apos;s Work Together <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
             </div>
