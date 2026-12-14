@@ -19,7 +19,7 @@ export const ProofAndContact: React.FC = () => {
   return (
     <>
       <section className="relative z-10 border-t border-white/10 bg-[#070708] py-28 md:py-36 px-6 md:px-12">
-        <div className="mx-auto max-w-7xl space-y-28">
+        <div className="mx-auto max-w-7xl space-y-24">
           <div>
             <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-white/45">
               05 / Journey &amp; Highlights
@@ -32,12 +32,12 @@ export const ProofAndContact: React.FC = () => {
               {ACHIEVEMENTS.map((ach) => (
                 <div
                   key={ach.title}
-                  className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-5 transition-colors hover:bg-white/[0.02] px-2"
+                  className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 py-5 transition-all duration-300 hover:bg-white/[0.03] hover:px-4 px-2 rounded-lg"
                 >
                   <span className="font-display text-lg sm:text-xl font-medium text-white/90">
                     {ach.title}
                   </span>
-                  <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-white/45">
+                  <span className="font-mono-code text-xs uppercase tracking-[0.2em] text-white/50">
                     {ach.badge}
                   </span>
                 </div>
@@ -86,7 +86,7 @@ export const ProofAndContact: React.FC = () => {
             </div>
           </div>
 
-          <div className="border-t border-white/10 pt-16 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="border-t border-white/10 pt-14 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
               <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-white/45">
                 Roots &amp; Ambition
@@ -103,50 +103,60 @@ export const ProofAndContact: React.FC = () => {
       </section>
 
       <section id="contact" className="relative z-10 border-t border-white/10 bg-[#09090b] py-28 md:py-36 px-6 md:px-12">
-        <div className="mx-auto max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-14">
+        <div className="mx-auto max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-5 space-y-6">
             <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-white/45">
               06 / Contact
             </p>
             <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight leading-[1.08] text-white">
-              Have an idea? Let&apos;s build it.
+              Let&apos;s Build Something Exceptional.
             </h2>
             <p className="text-base leading-relaxed text-white/65">
-              Want to collaborate on an AI tool, Java application, Team M2 project, or discuss tech, markets, or chess? Reach out directly.
+              Fill out the form or preview your live payload alongside—collaborate on Momo AI, Java engineering, Team M2 builds, markets, or chess.
             </p>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="rounded-xl border border-white/10 bg-[#070708] p-5 font-mono-code text-xs space-y-2 text-white/65">
+              <div className="text-[11px] uppercase tracking-[0.2em] text-white/40">
+                // LIVE PAYLOAD MODE
+              </div>
+              <div>
+                <span className="text-white/45">from:</span>{" "}
+                <span className="text-emerald-400">{form.name || "Visitor"}</span>
+              </div>
+              <div>
+                <span className="text-white/45">track:</span>{" "}
+                <span className="text-white">{form.projectType}</span>
+              </div>
+              <div className="truncate">
+                <span className="text-white/45">note:</span>{" "}
+                <span className="text-white/80">{form.message || "Ready to ship..."}</span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-3 pt-1">
               <a
                 href="mailto:codeswithshivam@gmail.com"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-black hover:bg-white/90 transition"
+                className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-black hover:bg-white/90 transition"
               >
                 <Mail className="h-3.5 w-3.5" />
                 Email Shivam
               </a>
               <a
                 href="tel:+917905055441"
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] text-white hover:border-white/50 transition"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 text-xs font-medium uppercase tracking-[0.16em] text-white hover:border-white/50 transition"
               >
                 <Phone className="h-3.5 w-3.5" />
                 +91 7905055441
               </a>
             </div>
 
-            <div className="pt-8 border-t border-white/10 space-y-2.5 font-mono-code text-xs text-white/65">
-              <p className="flex items-center gap-2">
-                <Mail className="h-3.5 w-3.5 text-white/45" />
-                <span>EMAIL — codeswithshivam@gmail.com</span>
-              </p>
-              <p className="flex items-center gap-2">
-                <Phone className="h-3.5 w-3.5 text-white/45" />
-                <span>PHONE — +91 7905055441</span>
-              </p>
+            <div className="pt-6 border-t border-white/10 space-y-2 font-mono-code text-xs text-white/65">
               <p className="flex items-center gap-2">
                 <MapPin className="h-3.5 w-3.5 text-white/45" />
-                <span>HOMETOWN — Jaunpur, Uttar Pradesh, India</span>
+                <span>Jaunpur, UP · VIT Vellore (&apos;30)</span>
               </p>
-              <p className="pt-1 text-white/50">
-                INSTAGRAM — <a href="https://instagram.com/codeswithshivam" target="_blank" rel="noreferrer" className="text-white underline hover:text-white/80">@codeswithshivam</a> · GITHUB — <a href="https://github.com/codeswithshivam-bit" target="_blank" rel="noreferrer" className="text-white underline hover:text-white/80">codeswithshivam-bit</a>
+              <p className="text-white/50">
+                codeswithshivam@gmail.com · @codeswithshivam
               </p>
             </div>
           </div>
@@ -159,7 +169,7 @@ export const ProofAndContact: React.FC = () => {
                   Message noted, {form.name || "friend"}.
                 </h3>
                 <p className="text-sm text-white/65 leading-relaxed">
-                  For the fastest reply on your <span className="text-white">{form.projectType}</span> inquiry, you can also email <a href="mailto:codeswithshivam@gmail.com" className="text-white underline">codeswithshivam@gmail.com</a> or call/WhatsApp <a href="tel:+917905055441" className="text-white underline">+91 7905055441</a>.
+                  For the fastest reply on your <span className="text-white">{form.projectType}</span> inquiry, email <a href="mailto:codeswithshivam@gmail.com" className="text-white underline">codeswithshivam@gmail.com</a> or call/WhatsApp <a href="tel:+917905055441" className="text-white underline">+91 7905055441</a>.
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
@@ -236,7 +246,7 @@ export const ProofAndContact: React.FC = () => {
 
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-black hover:bg-white/90 transition"
+                  className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-black hover:bg-white/90 hover:scale-[1.02] transition-all"
                 >
                   Send Message
                   <ArrowUpRight className="h-4 w-4" />
@@ -247,18 +257,24 @@ export const ProofAndContact: React.FC = () => {
         </div>
       </section>
 
-      <section className="relative z-10 border-t border-white/10 bg-[#070708] py-28 md:py-40 px-6 md:px-12 text-center">
-        <div className="mx-auto max-w-4xl space-y-8">
-          <h2 className="font-display text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.04] text-white">
-            Great code, sharp strategy, bold ideas. Let&apos;s build together.
-          </h2>
-          <div>
+      <section className="relative z-10 border-t border-white/10 bg-[#070708] pt-24 pb-16 px-6 md:px-12 overflow-hidden">
+        <div className="mx-auto max-w-7xl space-y-12">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <h2 className="font-display text-4xl sm:text-6xl font-bold tracking-tight leading-[1.04] text-white max-w-2xl">
+              Great code, sharp strategy, bold ideas. Let&apos;s build together.
+            </h2>
             <a
               href="#contact-form"
-              className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-black hover:scale-[1.02] transition-transform"
+              className="inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-black hover:scale-[1.02] transition-transform self-start md:self-auto"
             >
               Get in Touch →
             </a>
+          </div>
+
+          <div className="border-t border-white/10 pt-8 select-none">
+            <div className="font-display text-4xl sm:text-7xl md:text-8xl font-bold tracking-tight uppercase text-white/90 leading-none">
+              SHIVAM SINGH
+            </div>
           </div>
         </div>
       </section>
