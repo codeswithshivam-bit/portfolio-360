@@ -59,6 +59,15 @@ export const ProofAndContact: React.FC = () => {
             </div>
             <div className="lg:col-span-5 flex flex-wrap lg:justify-end gap-3">
               <a
+                href="https://www.linkedin.com/in/shivam-singh-chauhan"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-2.5 font-mono-code text-xs uppercase tracking-[0.18em] text-white hover:bg-white hover:text-black transition"
+              >
+                LinkedIn
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+              <a
                 href="https://github.com/codeswithshivam-bit"
                 target="_blank"
                 rel="noreferrer"
@@ -286,6 +295,7 @@ export const ProofAndContact: React.FC = () => {
           </div>
           <div>Jaunpur, UP · VIT &apos;30 · Team M2</div>
           <div className="flex items-center gap-6">
+            <a href="https://www.linkedin.com/in/shivam-singh-chauhan" target="_blank" rel="noreferrer" className="hover:text-white transition">LinkedIn</a>
             <a href="https://github.com/codeswithshivam-bit" target="_blank" rel="noreferrer" className="hover:text-white transition">GitHub</a>
             <a href="https://instagram.com/codeswithshivam" target="_blank" rel="noreferrer" className="hover:text-white transition">Instagram</a>
             <a href="mailto:codeswithshivam@gmail.com" className="hover:text-white transition">Email</a>

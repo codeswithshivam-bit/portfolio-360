@@ -35,3 +35,144 @@
 .animate-float-slow {
   animation: floatSlow 5s ease-in-out infinite;
 }
+html.light-theme {
+  background-color: #fcfbf7;
+  color: #1c1917;
+}
+
+html.light-theme body,
+html.light-theme .bg-\[\#070708\] {
+  background-color: #fcfbf7 !important;
+  color: #1c1917 !important;
+}
+
+/* Soft warm champagne-cream alternating sections */
+html.light-theme .bg-\[\#09090b\],
+html.light-theme .bg-\[\#0a0a0c\] {
+  background: linear-gradient(180deg, #f8f5ec 0%, #f4efe2 100%) !important;
+}
+
+/* Crisp white cards with warm golden shadow & border */
+html.light-theme .bg-\[\#0b0b0e\],
+html.light-theme .bg-\[\#0c0c0f\],
+html.light-theme .bg-\[\#0c0c10\],
+html.light-theme .bg-\[\#0d0d10\],
+html.light-theme .bg-\[\#0d0d11\] {
+  background-color: #ffffff !important;
+  box-shadow: 0 12px 32px -12px rgba(180, 131, 40, 0.14), 0 2px 8px rgba(28, 25, 23, 0.04) !important;
+}
+
+/* Rich espresso-charcoal primary typography */
+html.light-theme .text-white {
+  color: #1c1917 !important;
+}
+
+/* Warm antique gold & bronze accents on section eyebrows, stats & highlights */
+html.light-theme p.font-mono-code,
+html.light-theme span.font-mono-code,
+html.light-theme div.font-mono-code {
+  color: #9a6b16 !important;
+}
+
+html.light-theme .text-white\/95,
+html.light-theme .text-white\/90,
+html.light-theme .text-white\/85,
+html.light-theme .text-white\/80 {
+  color: #292524 !important;
+}
+
+html.light-theme .text-white\/75,
+html.light-theme .text-white\/70,
+html.light-theme .text-white\/65,
+html.light-theme .text-white\/60 {
+  color: #57534e !important;
+}
+
+html.light-theme .text-white\/55,
+html.light-theme .text-white\/50,
+html.light-theme .text-white\/45,
+html.light-theme .text-white\/40 {
+  color: #78716c !important;
+}
+
+html.light-theme .text-white\/30,
+html.light-theme .text-white\/25 {
+  color: rgba(180, 131, 40, 0.45) !important;
+}
+
+/* Golden hairline borders & dividers */
+html.light-theme .border-white\/10,
+html.light-theme .border-white\/12,
+html.light-theme .border-white\/15,
+html.light-theme .border-white\/20,
+html.light-theme .border-white\/25,
+html.light-theme .border-white\/30 {
+  border-color: rgba(198, 151, 63, 0.28) !important;
+}
+
+html.light-theme .divide-white\/10 > :not([hidden]) ~ :not([hidden]) {
+  border-color: rgba(198, 151, 63, 0.22) !important;
+}
+
+/* Luxurious Gold Gradient Primary Buttons */
+html.light-theme .bg-white,
+html.light-theme a.bg-white,
+html.light-theme button.bg-white {
+  background: linear-gradient(135deg, #d4a442 0%, #b48328 100%) !important;
+  color: #ffffff !important;
+  border-color: #b48328 !important;
+  box-shadow: 0 8px 20px -6px rgba(180, 131, 40, 0.45) !important;
+}
+
+html.light-theme a.bg-white:hover,
+html.light-theme button.bg-white:hover {
+  background: linear-gradient(135deg, #dfb150 0%, #9f711e 100%) !important;
+}
+
+/* Secondary pill buttons with champagne tint */
+html.light-theme .bg-white\/5,
+html.light-theme .bg-white\/10,
+html.light-theme .bg-white\/\[0\.04\] {
+  background-color: rgba(212, 164, 66, 0.1) !important;
+}
+
+html.light-theme .bg-black\/40,
+html.light-theme .bg-black\/30,
+html.light-theme .bg-black {
+  background-color: #f6f0e2 !important;
+  color: #1c1917 !important;
+}
+
+/* Project case artboards in warm ivory, gold & rose-amber */
+html.light-theme #work .bg-gradient-to-br {
+  background: linear-gradient(135deg, #fffdf9 0%, #f8efd9 55%, #f1dfc0 100%) !important;
+}
+
+/* Inputs & selects in Light Mode */
+html.light-theme input,
+html.light-theme textarea,
+html.light-theme select {
+  background-color: transparent !important;
+  color: #1c1917 !important;
+  border-color: rgba(180, 131, 40, 0.35) !important;
+}
+
+html.light-theme input::placeholder,
+html.light-theme textarea::placeholder {
+  color: #a8a29e !important;
+}
+
+html.light-theme select option {
+  background-color: #fcfbf7 !important;
+  color: #1c1917 !important;
+}
+
+/* Navbar light header */
+html.light-theme header {
+  border-color: rgba(198, 151, 63, 0.25) !important;
+}
+
+html.light-theme .light-hero-canvas {
+  mix-blend-mode: multiply;
+  filter: contrast(1.06) saturate(1.12);
+}

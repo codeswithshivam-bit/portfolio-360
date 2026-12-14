@@ -3,6 +3,7 @@ import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Preloader } from './components/Preloader';
+import { ThemeProvider } from './context/ThemeContext';
 import { CustomCursor } from './components/CustomCursor';
 import { Navbar } from './components/Navbar';
 import { Hero360 } from './components/Hero360';
@@ -35,24 +36,27 @@ export function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#070708] text-[#f5f5f7]">
-      <Preloader progress={loadProgress} isLoaded={isLoaded} />
-      <CustomCursor />
-      <Navbar />
-      <main>
-        <Hero360
-          totalFrames={126}
-          framePathPrefix="/frames/frame_"
-          frameExtension=".png"
-          onLoadProgress={setLoadProgress}
-          onLoadComplete={() => setTimeout(() => setIsLoaded(true), 250)}
-        />
-        <AboutAndMarquee />
-        <SelectedWork />
-        <SkillsAndServices />
-        <ProofAndContact />
-      </main>
-    </div>
+    <ThemeProvider>
+      <div className="min-h-screen bg-[#070708] text-[#f5f5f7] transition-colors duration-300">
+        <Preloader progress={loadProgress} isLoaded={isLoaded} />
+        <CustomCursor />
+        <Navbar />
+        <main>
+          <Hero360
+            totalFrames={126}
+            darkFramePrefix="/frames/frame_"
+            lightFramePrefix="/frames-light/frame_"
+            frameExtension=".png"
+            onLoadProgress={setLoadProgress}
+            onLoadComplete={() => setTimeout(() => setIsLoaded(true), 250)}
+          />
+          <AboutAndMarquee />
+          <SelectedWork />
+          <SkillsAndServices />
+          <ProofAndContact />
+        </main>
+      </div>
+    </ThemeProvider>
   );
 }
 
