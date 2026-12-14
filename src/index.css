@@ -174,5 +174,5 @@ html.light-theme header {
 
 html.light-theme .light-hero-canvas {
   mix-blend-mode: multiply;
-  filter: contrast(1.06) saturate(1.12);
+  filter: contrast(1.08) brightness(0.96) saturate(1.1);
 }

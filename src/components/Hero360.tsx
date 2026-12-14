@@ -86,34 +86,25 @@ export const Hero360: React.FC<Hero360Props> = ({
 
       const edgeSolid = isLight ? "#fcfbf7" : "#070708";
       const edgeZero = isLight ? "rgba(252, 251, 247, 0)" : "rgba(7, 7, 8, 0)";
-      const bottomStrong = isLight ? "rgba(252, 251, 247, 0.94)" : "rgba(7, 7, 8, 0.92)";
+      const bottomStrong = isLight ? "rgba(252, 251, 247, 0.9)" : "rgba(7, 7, 8, 0.9)";
 
-      // Smooth top edge blend in both modes
-      const topFade = ctx.createLinearGradient(0, drawY - 1, 0, drawY + targetHeight * 0.11);
-      topFade.addColorStop(0, edgeSolid);
-      topFade.addColorStop(1, edgeZero);
-      ctx.fillStyle = topFade;
-      ctx.fillRect(drawX - 2, drawY - 2, drawWidth + 4, targetHeight * 0.12);
-
-      // Left & right edge feather for seamless background integration
-      const leftFade = ctx.createLinearGradient(drawX, 0, drawX + drawWidth * 0.14, 0);
+      const leftFade = ctx.createLinearGradient(drawX, 0, drawX + drawWidth * 0.1, 0);
       leftFade.addColorStop(0, edgeSolid);
       leftFade.addColorStop(1, edgeZero);
       ctx.fillStyle = leftFade;
-      ctx.fillRect(drawX - 2, drawY - 1, drawWidth * 0.15, targetHeight + 2);
+      ctx.fillRect(drawX - 1, drawY, drawWidth * 0.11, targetHeight);
 
-      const rightFade = ctx.createLinearGradient(drawX + drawWidth * 0.86, 0, drawX + drawWidth, 0);
+      const rightFade = ctx.createLinearGradient(drawX + drawWidth * 0.9, 0, drawX + drawWidth, 0);
       rightFade.addColorStop(0, edgeZero);
       rightFade.addColorStop(1, edgeSolid);
       ctx.fillStyle = rightFade;
-      ctx.fillRect(drawX + drawWidth * 0.85, drawY - 1, drawWidth * 0.16, targetHeight + 2);
+      ctx.fillRect(drawX + drawWidth * 0.89, drawY, drawWidth * 0.12, targetHeight);
 
-      // Smooth bottom blend into the section base
-      const bottomFade = ctx.createLinearGradient(0, height * 0.84, 0, height);
+      const bottomFade = ctx.createLinearGradient(0, height * 0.86, 0, height);
       bottomFade.addColorStop(0, edgeZero);
       bottomFade.addColorStop(1, bottomStrong);
       ctx.fillStyle = bottomFade;
-      ctx.fillRect(0, height * 0.84, width, height * 0.16);
+      ctx.fillRect(0, height * 0.86, width, height * 0.14);
     }
     ctx.restore();
   };
@@ -202,7 +193,10 @@ export const Hero360: React.FC<Hero360Props> = ({
       aria-label="Interactive 360-degree portrait showcase"
       className="relative h-screen w-full overflow-hidden bg-[#070708] transition-colors duration-500"
     >
-      <canvas ref={canvasRef} className="pointer-events-none absolute inset-0 h-full w-full" />
+      <canvas
+        ref={canvasRef}
+        className="light-hero-canvas pointer-events-none absolute inset-0 h-full w-full"
+      />
 
       <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-between px-6 pt-28 pb-8 md:px-12 md:pt-32 md:pb-10">
         <div className="grid grid-cols-1 md:grid-cols-12 items-start gap-6">
