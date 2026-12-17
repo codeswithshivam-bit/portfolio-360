@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Preloader } from './components/Preloader';
 import { ThemeProvider } from './context/ThemeContext';
 import { CustomCursor } from './components/CustomCursor';
@@ -228,6 +229,7 @@ export function App() {
         <Preloader progress={loadProgress} isLoaded={isLoaded} />
         <CustomCursor />
         <Navbar />
+        <SpeedInsights />
         <main>
           <Hero360
             totalFrames={126}
